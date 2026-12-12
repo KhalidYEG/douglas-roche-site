@@ -1,0 +1,30 @@
+---
+layout: layout.njk
+title: Books
+---
+
+<h1>Books by Douglas Roche</h1>
+<p>Select a book below for full details, reviews, and ordering information.</p>
+
+<div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:2rem; margin-top:2rem;">
+  {% for book in collections.books | reverse %}
+    <div style="background:#fff; border:1px solid #e2dfd7; border-radius:6px; padding:1.25rem; display:flex; flex-direction:column;">
+      {% if book.data.cover %}
+        <a href="{{ book.url }}">
+          <img src="{{ book.data.cover }}" alt="{{ book.data.title }}" 
+               style="width:100%; height:260px; object-fit:contain; background:#faf9f6; border-radius:4px; margin-bottom:1rem;" />
+        </a>
+      {% endif %}
+      <h2 style="font-size:1.15rem; margin:0 0 0.3rem;">
+        <a href="{{ book.url }}" style="color:#1b365d; text-decoration:none;">{{ book.data.title }}</a>
+      </h2>
+      <p style="color:#5c6470; font-size:0.85rem; margin:0 0 0.75rem;">
+        {{ book.data.publisher }} ({{ book.data.year }})
+      </p>
+      <p style="font-size:0.95rem; flex:1; margin:0 0 1rem;">{{ book.data.summary }}</p>
+      <a href="{{ book.url }}" style="color:#8b2635; font-weight:600; font-size:0.9rem; text-decoration:none;">
+        Read more &rarr;
+      </a>
+    </div>
+  {% endfor %}
+</div>

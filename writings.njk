@@ -1,0 +1,75 @@
+---
+layout: layout.njk
+title: Writings Archive
+---
+
+<h1>Writings &amp; Speeches ({{ archive.totalCount }})</h1>
+<p>Articles, parliamentary speeches, and lectures from 1997 to 2026.</p>
+
+<div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin:1.5rem 0 2rem;">
+  <input id="searchBox" type="search" placeholder="Search titles or publications..."
+         style="flex:1; min-width:240px; padding:0.6rem 0.8rem; border:1px solid #ccc; border-radius:4px; font-size:1rem;" />
+  <select id="catFilter" style="padding:0.6rem 0.8rem; border:1px solid #ccc; border-radius:4px; font-size:1rem;">
+    <option value="all">All Topics</option>
+    <option value="nuclear">Nuclear Disarmament &amp; Peace</option>
+    <option value="social_justice">Social Justice &amp; Human Rights</option>
+    <option value="senate_reform">Senate &amp; Canadian Politics</option>
+    <option value="misc">Miscellaneous</option>
+  </select>
+</div>
+
+{% for group in archive.writings | groupByYear %}
+  <section class="year-group" data-year="{{ group.year }}" style="margin-bottom:2.5rem;">
+    <h2 style="border-bottom:2px solid #1b365d; padding-bottom:0.3rem; position:sticky; top:0; background:#faf9f6;">
+      {{ group.year }}
+    </h2>
+    <ul style="list-style:none; padding:0; margin:0;">
+      {% for item in group.items %}
+        <li class="writing-item" data-cat="{{ item.category }}"
+            style="padding:0.65rem 0; border-bottom:1px solid #e2dfd7; display:flex; gap:1rem; align-items:baseline;">
+          <span style="min-width:65px; color:#5c6470; font-size:0.9rem; font-variant-numeric:tabular-nums;">
+            {{ item.displayDate }}
+          </span>
+          <div>
+            <a href="{{ item.url | resolveUrl }}" target="_blank" rel="noopener"
+               style="color:#1b365d; font-weight:500; text-decoration:none;">
+              {{ item.title }}
+            </a>
+            {% if item.venue %}
+              <span style="color:#5c6470; font-size:0.9rem;"> &mdash; <em>{{ item.venue }}</em></span>
+            {% endif %}
+            <span style="font-size:0.75rem; text-transform:uppercase; background:#eae6dc; padding:0.15rem 0.4rem; border-radius:3px; margin-left:0.4rem;">
+              {{ item.mediaType }}
+            </span>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+
+<script>
+  const searchBox = document.getElementById("searchBox");
+  const catFilter = document.getElementById("catFilter");
+  const items = document.querySelectorAll(".writing-item");
+  const sections = document.querySelectorAll(".year-group");
+
+  function filterArchive() {
+    const query = searchBox.value.toLowerCase().trim();
+    const cat = catFilter.value;
+
+    items.forEach(li => {
+      const matchesText = li.textContent.toLowerCase().includes(query);
+      const matchesCat = (cat === "all" || li.dataset.cat === cat);
+      li.style.display = (matchesText && matchesCat) ? "flex" : "none";
+    });
+
+    sections.forEach(sec => {
+      const visible = sec.querySelectorAll('.writing-item[style*="display: flex"]');
+      sec.style.display = visible.length ? "block" : "none";
+    });
+  }
+
+  searchBox.addEventListener("input", filterArchive);
+  catFilter.addEventListener("change", filterArchive);
+</script>
