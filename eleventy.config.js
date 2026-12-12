@@ -1,14 +1,7 @@
 module.exports = function (eleventyConfig) {
-  // Preserve your existing PDF/HTML folder tree untouched
   eleventyConfig.addPassthroughCopy("writings/documents");
   eleventyConfig.addPassthroughCopy("images");
 
-  // Allow "| safe" in both Liquid and Nunjucks templates
-  eleventyConfig.addFilter("safe", function (value) {
-    return value;
-  });
-
-  // Group writings by year (newest first)
   eleventyConfig.addFilter("groupByYear", function (writings) {
     if (!Array.isArray(writings)) return [];
     const groups = {};
@@ -22,7 +15,6 @@ module.exports = function (eleventyConfig) {
       .map((year) => ({ year, items: groups[year] }));
   });
 
-  // Resolve relative document paths vs external http links
   eleventyConfig.addFilter("resolveUrl", function (url) {
     if (!url) return "#";
     if (url.startsWith("http://") || url.startsWith("https://")) return url;
