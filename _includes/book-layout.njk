@@ -17,11 +17,12 @@ layout: layout.njk
 
 
     {% if links %}
-      <div style="margin:1.25rem 0;">
-        <p style="font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.05em; color:#5c6470; margin-bottom:0.5rem;">
-          Available From
-        </p>
-        <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+    <div style="margin:1.25rem 0;">
+      <p style="font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.05em; color:#5c6470; margin-bottom:0.5rem;">
+        Where to Find This Book
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+        {% if links %}
           {% if links.publisher %}
             <a href="{{ links.publisher }}" target="_blank" rel="noopener"
                style="background:#8b2635; color:#fff; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
@@ -31,7 +32,7 @@ layout: layout.njk
           {% if links.amazon %}
             <a href="{{ links.amazon }}" target="_blank" rel="noopener"
                style="border:1px solid #1b365d; color:#1b365d; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
-              Amazon
+              Amazon.ca
             </a>
           {% endif %}
           {% if links.kobo %}
@@ -50,21 +51,16 @@ layout: layout.njk
             <a href="{{ links.bookfinder }}" target="_blank" rel="noopener"
                style="border:1px solid #5c6470; color:#5c6470; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
               BookFinder
-              </a>
-            {% endif %}
-            
-          {% endif %} 
-            
-            
-          <a href="https://worldcat.org:{{ title | urlencode }}+au:Douglas+Roche" target="_blank" rel="noopener"
+            </a>
+          {% endif %}
+        {% endif %}
+
+        <a href="https://worldcat.org:{{ title | urlencode }}+au:Douglas+Roche" target="_blank" rel="noopener"
            style="border:1px solid #5c6470; color:#5c6470; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
           WorldCat
         </a>
-                       
-            
-        </div>
       </div>
-
+    </div>
 
     <div style="margin-top:1.5rem;">
       {{ content | safe }}
