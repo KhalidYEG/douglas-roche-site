@@ -3,7 +3,7 @@ title: Keep Hope Alive
 year: 2023
 publisher: Novalis
 isbn: 978-2896888948
-cover: /images/keep-hope-alive.jpg
+cover: /images/KeepHopeAlive.jpg
 buyUrl: https://novalis.ca
 summary: Essays for a war-free world, reflecting on building a culture of peace in an era of global turmoil.
 ---
