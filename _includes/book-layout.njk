@@ -12,8 +12,9 @@ layout: layout.njk
   <div style="flex:1; min-width:280px;">
     <h1 style="margin-top:0; margin-bottom:0.4rem;">{{ title }}</h1>
     <p style="color:#5c6470; margin-top:0;">
-      {% if publisher %}{{ publisher }}{% endif %}{% if year %} ({{ year }}){% endif %}
+      {% if publisher %}{{ publisher }}{% endif %}{% if year %} ({{ year }}){% endif %}{% if isbn %} &bull; ISBN: {{ isbn }}{% endif %}
     </p>
+
 
     {% if links %}
       <div style="margin:1.25rem 0;">
