@@ -10,31 +10,16 @@ title: Home
 </section>
 
 
-{#
-<section style="display:flex; flex-wrap:wrap; gap:2rem; align-items:center; margin-bottom:3rem;">
-  <img src="/images/portrait.jpg" alt="Hon. Douglas Roche, O.C." 
-       style="width:210px; height:auto; border-radius:6px; border:1px solid #e2dfd7;" />
-  <div style="flex:1; min-width:280px;">
-    <h1 style="margin-top:0;">Hon. Douglas Roche, O.C.</h1>
-    <p style="font-size:1.15rem; color:#3a3f47;">
-      Author, parliamentarian, diplomat, and lifelong advocate for nuclear disarmament, human security, and a global culture of peace.
-    </p>
-    <p>
-      <a href="/bio/" style="...">Read Biography</a>
-      <a href="/books/" style="...">Explore Books</a>
-    </p>
-  </div>
-</section>
-#}
+
 
 <section style="margin-bottom:2.5rem;">
   <img src="/images/home-banner.jpg"
        alt="Hon. Douglas Roche, O.C. — Author, parliamentarian, diplomat. Lifelong advocate for nuclear disarmament, human security, and a global culture of peace."
-       style="width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" />
+       style="width:100%; height:auto; border-radius:6px; border:0px solid #e2dfd7; display:block;" />
 </section>
 
 
-<hr style="border:0; border-top:1px solid #e2dfd7; margin:2.5rem 0;" />
+
 
 {% set latestBook = (collections.books | sortBooks)[0] %}
 {% if latestBook %}
