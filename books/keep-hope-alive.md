@@ -1,5 +1,5 @@
 ---
-title: Keep Hope Alive
+title: Keep Hope Alive: Essays for a War-free World
 year: 2023
 publisher: Novalis
 isbn: 978-2896888948

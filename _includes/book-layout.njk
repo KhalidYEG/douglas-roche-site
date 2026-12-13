@@ -31,7 +31,7 @@ layout: layout.njk
           {% if links.amazon %}
             <a href="{{ links.amazon }}" target="_blank" rel="noopener"
                style="border:1px solid #1b365d; color:#1b365d; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
-              Amazon.ca
+              Amazon
             </a>
           {% endif %}
           {% if links.kobo %}
@@ -46,9 +46,25 @@ layout: layout.njk
               Apple Books
             </a>
           {% endif %}
+          {% if links.bookfinder %}
+            <a href="{{ links.bookfinder }}" target="_blank" rel="noopener"
+               style="border:1px solid #5c6470; color:#5c6470; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
+              BookFinder
+              </a>
+            {% endif %}
+            
+          {% endif %} 
+            
+            
+          <a href="https://worldcat.org:{{ title | urlencode }}+au:Douglas+Roche" target="_blank" rel="noopener"
+           style="border:1px solid #5c6470; color:#5c6470; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
+          WorldCat
+        </a>
+                       
+            
         </div>
       </div>
-    {% endif %}
+
 
     <div style="margin-top:1.5rem;">
       {{ content | safe }}
