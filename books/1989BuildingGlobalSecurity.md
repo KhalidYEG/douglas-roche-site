@@ -1,19 +1,13 @@
 ---
-title: ""
-year: 
-publisher: 
-isbn: 
-cover: /images/.jpg
+title: "Building Global Security: Agenda for the 1990s"
+year: 1989
+publisher: NC Press
+isbn: 978-1550210576
+cover: /images/BuildingGlobalSecurity.jpg
 summary: 
 
 links:
-  amazon: https://amazon.ca...
-  kobo: https://kobo.com...
-  apple: https://apple.com...
+  worldcat: https://search.worldcat.org/title/20264819
+
 ---
 
-In *Values | Chaos*, Senator Douglas Roche examines Canada's diplomatic choices in a rapidly shifting global order.
-
-### Reviews & Media
-* **The Hill Times:** ["A timely call for principled Canadian diplomacy"](https://example.com)
-* **Book Launch Video:** [Watch Senator Roche's launch discussion on YouTube](https://youtube.com...)
