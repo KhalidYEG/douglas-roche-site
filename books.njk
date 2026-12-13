@@ -7,7 +7,7 @@ title: Books
 <p>Select a book below for full details, reviews, and ordering information.</p>
 
 <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:2rem; margin-top:2rem;">
-  {% for book in collections.books | reverse %}
+  {% for book in collections.books | sortBooks %}
     <div style="background:#fff; border:1px solid #e2dfd7; border-radius:6px; padding:1.25rem; display:flex; flex-direction:column;">
       {% if book.data.cover %}
         <a href="{{ book.url }}">

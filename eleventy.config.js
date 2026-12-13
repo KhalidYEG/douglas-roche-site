@@ -20,6 +20,12 @@ module.exports = function (eleventyConfig) {
     if (url.startsWith("http://") || url.startsWith("https://")) return url;
     return `/writings/${url.replace(/^\/+/, "")}`;
   });
+  
+    eleventyConfig.addFilter("sortBooks", function (books) {
+    if (!Array.isArray(books)) return [];
+    return [...books].sort((a, b) => (b.data.year || 0) - (a.data.year || 0));
+  });
+
 
   return {
     markdownTemplateEngine: "njk",

@@ -4,7 +4,7 @@ title: Home
 ---
 
 <section style="display:flex; flex-wrap:wrap; gap:2rem; align-items:center; margin-bottom:3rem;">
-  <img src="/images/portrait.jpg" alt="Senator Douglas Roche, O.C." 
+  <img src="/images/portrait.jpg" alt="Hon. Douglas Roche, O.C." 
        style="width:210px; height:auto; border-radius:6px; border:1px solid #e2dfd7;" />
   <div style="flex:1; min-width:280px;">
     <h1 style="margin-top:0;">Senator Douglas Roche, O.C.</h1>
@@ -19,6 +19,46 @@ title: Home
 </section>
 
 <hr style="border:0; border-top:1px solid #e2dfd7; margin:2.5rem 0;" />
+
+{% set latestBook = (collections.books | sortBooks)[0] %}
+{% if latestBook %}
+<section style="background:#ffffff; border:1px solid #e2dfd7; border-left:4px solid #8b2635; border-radius:6px; padding:1.75rem; margin:2.5rem 0; display:flex; flex-wrap:wrap; gap:1.75rem; align-items:center;">
+  {% if latestBook.data.cover %}
+    <a href="{{ latestBook.url }}" style="flex-shrink:0;">
+      <img src="{{ latestBook.data.cover }}" alt="Cover of {{ latestBook.data.title }}"
+           style="width:145px; height:auto; border-radius:4px; box-shadow:0 6px 16px rgba(0,0,0,0.12); display:block;" />
+    </a>
+  {% endif %}
+  <div style="flex:1; min-width:250px;">
+    <span style="display:inline-block; font-size:0.75rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#8b2635; margin-bottom:0.35rem;">
+      Latest Book &bull; {{ latestBook.data.year }}
+    </span>
+    <h2 style="margin:0 0 0.4rem; font-size:1.5rem;">
+      <a href="{{ latestBook.url }}" style="color:#1b365d; text-decoration:none;">{{ latestBook.data.title }}</a>
+    </h2>
+    {% if latestBook.data.publisher %}
+      <p style="margin:0 0 0.75rem; color:#5c6470; font-size:0.9rem;">
+        Published by <em>{{ latestBook.data.publisher }}</em>
+      </p>
+    {% endif %}
+    <p style="margin:0 0 1.15rem; color:#22252a;">
+      {{ latestBook.data.summary }}
+    </p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
+      <a href="{{ latestBook.url }}" style="background:#1b365d; color:#fff; padding:0.5rem 1rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
+        About the Book
+      </a>
+      {% if latestBook.data.buyUrl %}
+        <a href="{{ latestBook.data.buyUrl }}" target="_blank" rel="noopener" style="border:1px solid #8b2635; color:#8b2635; padding:0.5rem 1rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
+          Order from Publisher
+        </a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+
 
 <h2>Recent Writings &amp; Speeches</h2>
 <ul style="list-style:none; padding:0;">
