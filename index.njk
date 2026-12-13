@@ -17,7 +17,7 @@ title: Home
 
 {% set latestBook = (collections.books | sortBooks)[0] %}
 {% if latestBook %}
-<section style="background:#ffffff; border:1px solid #e2dfd7; border-left:4px solid #8b2635; border-radius:6px; padding:1.75rem; margin:2.5rem 0; display:flex; flex-wrap:wrap; gap:1.75rem; align-items:center;">
+<section style="background:#ffffff; border:2px solid #8b2635; border-radius:6px; padding:1.75rem; margin:2.5rem 0; display:flex; flex-wrap:wrap; gap:1.75rem; align-items:center; box-shadow:0 4px 14px rgba(27, 54, 93, 0.06);">
   {% if latestBook.data.cover %}
     <a href="{{ latestBook.url }}" style="flex-shrink:0;">
       <img src="{{ latestBook.data.cover }}" alt="Cover of {{ latestBook.data.title }}"
