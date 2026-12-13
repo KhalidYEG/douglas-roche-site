@@ -2,7 +2,7 @@
 title: "Values | Chaos: Discovering Mark Carney and Canada's Role in a Ruptured World"
 year: 2026
 publisher: Khalid Yaqub
-isbn: "978-1069280305(Print) /  978-1069280312 (eBook)"
+isbn: "978-1069280305 (Print) /  978-1069280312 (eBook)"
 cover: /images/ValuesChaosCover.jpg
 summary: An examination of Canadian leadership, values, and multilateral diplomacy in a fractured world.
 links:
@@ -21,4 +21,12 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 * **Book Launch Video:** [Watch Senator Roche's launch discussion on YouTube](https://youtube.com...)
 
 
-![Praise for *Values | Chaos* ](/images/ValuesChaosFlyer.jpg)
+
+<figure style="margin:1.75rem 0;">
+  <img src="/images/ValuesChaosFlyer.jpg" alt="Praise for *Values | Chaos*"
+       style="max-width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" />
+  <figcaption style="font-size:0.85rem; color:#5c6470; margin-top:0.5rem;">
+    Praise for *Values | Chaos*.
+  </figcaption>
+</figure>
+
