@@ -4,7 +4,7 @@ year: 2014
 publisher: Lorimer
 isbn: 978-1459406230 
 cover: /images/Peacemakers.jpg
-summary: 
+summary: Shows how everyday activists, leaders, and international laws are working together to end war and build lasting global security.
 
 links:
   publisher: https://lorimer.ca/adults/product/peacemakers/
