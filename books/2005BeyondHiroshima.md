@@ -1,10 +1,10 @@
 ---
-title: ""
-year: 
-publisher: 
-isbn: 
-cover: /images/.jpg
-summary: 
+title: "Beyond Hiroshima: The Non-Proliferation Treaty in Crisis"
+year: 2005
+publisher: Novalis
+isbn: 9782895076704
+cover: /images/BeyondHiroshima.jpg
+summary: Outlines diplomatic solutions to overcome the crisis facing the Nuclear Non-Proliferation Treaty.
 
 links:
   amazon: https://amazon.ca...

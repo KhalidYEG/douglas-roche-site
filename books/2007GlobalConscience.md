@@ -1,10 +1,10 @@
 ---
-title: ""
-year: 
-publisher: 
-isbn: 
-cover: /images/.jpg
-summary: 
+title: "Global Conscience"
+year: 2007
+publisher: Novalis
+isbn: 9782895079088
+cover: /images/GlobalConscience.jpg
+summary: Explores the rise of an interconnected global conscience driven by civil society and international cooperation to confront war, poverty, and environmental threats.
 
 links:
   amazon: https://amazon.ca...
