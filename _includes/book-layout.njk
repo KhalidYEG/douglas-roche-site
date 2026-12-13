@@ -15,8 +15,6 @@ layout: layout.njk
       {% if publisher %}{{ publisher }}{% endif %}{% if year %} ({{ year }}){% endif %}{% if isbn %} &bull; ISBN: {{ isbn }}{% endif %}
     </p>
 
-
-    {% if links %}
     <div style="margin:1.25rem 0;">
       <p style="font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.05em; color:#5c6470; margin-bottom:0.5rem;">
         Where to Find This Book
@@ -50,14 +48,14 @@ layout: layout.njk
           {% if links.bookfinder %}
             <a href="{{ links.bookfinder }}" target="_blank" rel="noopener"
                style="border:1px solid #5c6470; color:#5c6470; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
-              BookFinder
+              Find Used (BookFinder)
             </a>
           {% endif %}
         {% endif %}
 
         <a href="https://worldcat.org:{{ title | urlencode }}+au:Douglas+Roche" target="_blank" rel="noopener"
            style="border:1px solid #5c6470; color:#5c6470; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
-          WorldCat
+          Find in a Library (WorldCat)
         </a>
       </div>
     </div>
