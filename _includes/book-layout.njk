@@ -27,6 +27,12 @@ layout: layout.njk
               Publisher ({{ publisher }})
             </a>
           {% endif %}
+          {% if links.bookmanager %}
+            <a href="{{ links.bookmanager }}" target="_blank" rel="noopener"
+               style="border:1px solid #1b365d; color:#1b365d; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
+              Local Bookstores
+            </a>
+          {% endif %}
           {% if links.amazon %}
             <a href="{{ links.amazon }}" target="_blank" rel="noopener"
                style="border:1px solid #1b365d; color:#1b365d; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">

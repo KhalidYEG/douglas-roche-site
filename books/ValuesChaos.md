@@ -6,6 +6,7 @@ isbn: "978-1069280305 (Print) /  978-1069280312 (eBook)"
 cover: /images/ValuesChaosCover.jpg
 summary: An examination of Canadian leadership, values, and multilateral diplomacy in a fractured world.
 links:
+  bookmanager: https://bookmanager.com/browse/filter/v/date/t/Values%20Chaos%20Douglas%20Roche
   amazon: https://www.amazon.ca/gp/product/1069280305
   kobo: https://www.kobo.com/ca/en/ebook/values-chaos
   apple: https://books.apple.com/ca/book/values-chaos/id6809992685
@@ -30,3 +31,15 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
   </figcaption>
 </figure>
 
+
+
+<div style="margin:1.75rem 0; max-width:720px;">
+  <iframe
+    src="https://youtube-nocookie.com"
+    title="Book Launch Video"
+    style="width:100%; aspect-ratio:16 / 9; border:0; border-radius:6px; box-shadow:0 4px 12px rgba(0,0,0,0.08);"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
