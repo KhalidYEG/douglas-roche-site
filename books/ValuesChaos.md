@@ -3,7 +3,7 @@ title: "Values | Chaos: Discovering Mark Carney and Canada's Role in a Ruptured 
 year: 2026
 publisher: Khalid Yaqub
 isbn: 978-2896888948
-cover: /images/values-chaos.jpg
+cover: /images/ValuesChaosCover.jpg
 summary: An examination of Canadian leadership, values, and multilateral diplomacy in a fractured world.
 links:
   amazon: https://amazon.ca...
