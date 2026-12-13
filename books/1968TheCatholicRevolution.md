@@ -8,7 +8,9 @@ summary: Looks at internal divisions and shifts within the Catholic Church
 
 links:
   amazon: https://www.amazon.ca/dp/B001MS9SKC
-  BookFinder: https://www.bookfinder.com/search/?author=&binding=ANY&condition=ANY&currency=CAD&destination=CA&firstEdition=false&isbn=&keywords=Douglas+Roche&language=EN&maxPrice=&minPrice=&noIsbn=false&noPrintOnDemand=false&publicationMaxYear=&publicationMinYear=&publisher=&bunchKey=E8Rstt8bHBHevK9cfVEOjnE-J6c_0_11&signed=false&title=&viewAll=false&bunchTitle=The+Catholic+Revolution&bunchAuthor=Roche%2C+Douglas&searchOrigin=HOME
+  bookfinder: https://www.bookfinder.com/search/?author=&binding=ANY&condition=ANY&currency=CAD&destination=CA&firstEdition=false&isbn=&keywords=Douglas+roche&language=EN&maxPrice=&minPrice=&noIsbn=false&noPrintOnDemand=false&publicationMaxYear=&publicationMinYear=&publisher=&bunchKey=E8Rstt8bHBHevK9cfVEOjnE-J6c_0_13&signed=false&title=&viewAll=false&bunchTitle=The+Catholic+Revolution&bunchAuthor=Roche%2C+Douglas&searchOrigin=HOME
+  
+
 
 ---
 
