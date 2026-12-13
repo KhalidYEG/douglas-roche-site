@@ -1,6 +1,6 @@
 ---
-title: ""
-year: 
+title: "Politicians for Peace"
+year: 1983
 publisher: 
 isbn: 
 cover: /images/.jpg

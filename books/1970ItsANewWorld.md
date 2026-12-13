@@ -1,6 +1,6 @@
 ---
-title: ""
-year: 
+title: "It's a New World"
+year: 1970
 publisher: 
 isbn: 
 cover: /images/.jpg

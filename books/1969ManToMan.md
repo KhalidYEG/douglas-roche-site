@@ -1,6 +1,6 @@
 ---
-title: ""
-year: 
+title: "Man to Man"
+year: 1969
 publisher: 
 isbn: 
 cover: /images/.jpg

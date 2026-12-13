@@ -1,6 +1,6 @@
 ---
-title: ""
-year: 
+title: "The Human Side of Politics"
+year: 1976
 publisher: 
 isbn: 
 cover: /images/.jpg

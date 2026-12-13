@@ -1,6 +1,6 @@
 ---
-title: ""
-year: 
+title: "Justice Not Charity"
+year: 1976
 publisher: 
 isbn: 
 cover: /images/.jpg

@@ -1,6 +1,6 @@
 ---
-title: ""
-year: 
+title: "What Development is All About"
+year: 1979
 publisher: 
 isbn: 
 cover: /images/.jpg
