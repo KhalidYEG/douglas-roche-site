@@ -1,4 +1,5 @@
 module.exports = function (eleventyConfig) {
+  eleventyConfig.ignores.add("writings/documents/**");	
   eleventyConfig.addPassthroughCopy("writings/documents");
   eleventyConfig.addPassthroughCopy("images");
 
