@@ -9,9 +9,9 @@ summary:
 links:
   publisher: https://lorimer.ca/adults/product/peacemakers/
   bookmanager: https://bookmanager.com/browse/filter/v/date/t/Peacemakers%20Douglas%20Roche
-  amazon: https://amazon.ca...
-  kobo: https://kobo.com...
-  apple: https://apple.com...
+  amazon: https://www.amazon.ca/Peacemakers-people-around-world-building/dp/1459406230
+  kobo: https://www.kobo.com/ca/en/ebook/peacemakers-3?sId=c04ab9f1-5612-4a0b-9546-9c168240bfa4&ssId=pnRK5jB2k-pmc9cswWfjo
+  apple: https://books.apple.com/ca/book/peacemakers/id6442894059
 ---
 
 A world without war: this is the vision that Douglas Roche has pursued for decades. A long-time Progressive Conservative Member of Parliament, Canadian ambassador for disarmament, and later a senator, Roche has been in the thick of international affairs for more than forty years.
