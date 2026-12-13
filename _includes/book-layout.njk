@@ -51,13 +51,13 @@ layout: layout.njk
               BookFinder
             </a>
           {% endif %}
+           {% if links.worldcat %}
+            <a href="{{ links.worldcat }}" target="_blank" rel="noopener"
+               style="border:1px solid #5c6470; color:#5c6470; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
+              WorldCat
+            </a>
+          {% endif %}
         {% endif %}
-
-        <a href="https://worldcat.org{{ title | urlencode }}+Douglas+Roche" target="_blank" rel="noopener" style="border:1px solid #5c6470; color:#5c6470; padding:0.45rem 0.95rem; border-radius:4px; text-decoration:none; font-size:0.9rem; font-weight:500;">
-          WorldCat
-        </a>
-
-
       </div>
     </div>
 
