@@ -1,19 +1,19 @@
 ---
 title: "Man to Man"
 year: 1969
-publisher: 
-isbn: 
-cover: /images/.jpg
-summary: 
+publisher: Bruce Publishing
+isbn: N/A 
+cover: /images/ManToMan.jpg
+summary: A candid dialogue on renewal in the Catholic Church following the Second Vatican Council
 
 links:
-  amazon: https://amazon.ca...
-  kobo: https://kobo.com...
-  apple: https://apple.com...
+
 ---
 
-In *Values | Chaos*, Senator Douglas Roche examines Canada's diplomatic choices in a rapidly shifting global order.
+Co-authored by Douglas J. Roche and Catholic Bishop Remi De Roo, capturing a candid dialogue on renewal in the Catholic Church following the Second Vatican Council.
 
-### Reviews & Media
-* **The Hill Times:** ["A timely call for principled Canadian diplomacy"](https://example.com)
-* **Book Launch Video:** [Watch Senator Roche's launch discussion on YouTube](https://youtube.com...)
+• Post-Vatican II Renewal. Examines the major shifts in Catholic life, authority, and lay involvement during the late 1960s.
+
+• Dialogue Format. Presents an open exchange between a progressive Canadian bishop and an outspoken Catholic journalist on faith, social justice, and the Church's role in the modern world.
+
+• Canadian Catholic Context. Reflects the reform-minded spirit of Western Canadian Catholicism in the era leading up to Roche's entry into federal politics.
