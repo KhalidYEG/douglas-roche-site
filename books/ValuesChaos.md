@@ -4,7 +4,7 @@ year: 2026
 publisher: Khalid Yaqub
 isbn: "978-1069280305 (Print) /  978-1069280312 (eBook)"
 cover: /images/ValuesChaosCover.jpg
-summary: An examination of Canadian leadership, values, and multilateral diplomacy in a fractured world.
+summary: Traces Mark Carney's approach to peace and security issues as Canada fends of the avaricious President Trump. Examines how Canada's dramatic increase in military spending squares off with commitments to human rights and the UN agenda for peace. 
 links:
   bookmanager: https://bookmanager.com/browse/filter/v/date/t/Values%20Chaos%20Douglas%20Roche
   amazon: https://www.amazon.ca/gp/product/1069280305

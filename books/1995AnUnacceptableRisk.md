@@ -17,7 +17,3 @@ links:
 • Nuclear Abolition Movement. Chronicles the growing international campaign pushing for the complete elimination of nuclear arsenals rather than indefinite deterrence.
 
 • Civil Society & Ethics. Explores the ethical case against nuclear weapons and highlights the vital role of grassroots organizations and civil society in shaping global security.
-
-### Reviews & Media
-* **The Hill Times:** ["A timely call for principled Canadian diplomacy"](https://example.com)
-* **Book Launch Video:** [Watch Senator Roche's launch discussion on YouTube](https://youtube.com...)
