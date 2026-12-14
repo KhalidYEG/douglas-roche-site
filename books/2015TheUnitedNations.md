@@ -8,7 +8,10 @@ summary: Documents how the UN is working to address key issues that threaten hum
 
 links:
   publisher: https://lorimer.ca/adults/product/the-united-nations-in-the-21st-century/
+  bookmanager: https://bookmanager.com/browse/filter/v/date/t/The%20United%20Nations%20in%20the%2021st%20Century%20Douglas%20Roche
   amazon: https://www.amazon.ca/United-Nations-21st-Century-challenging/dp/1459409493/
+  apple: https://books.apple.com/ca/book/the-united-nations-in-the-21st-century/id6467261452
+  
 
 ---
 

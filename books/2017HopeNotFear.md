@@ -4,9 +4,11 @@ year: 2017
 publisher: Khalid Yaqub
 isbn: 978-0995911307
 cover: /images/HopeNotFear.jpg
-summary: An examination of Canadian leadership, values, and multilateral diplomacy in a fractured world.
+summary: A calm assessment of the gains the world has already made, strengthening us to fight back against the shrill voices of fear.
 links:
+  bookmanager: https://bookmanager.com/browse/filter/v/date/t/Keep%20Hope%20Alive%20Douglas%20Roche
   amazon: https://www.amazon.ca/Hope-Not-Fear-Building-Fractured/dp/0995911304/
+
 ---
 
 The bursts of terrorism, bombings and political turmoil in today’s world have convinced many people that peace is impossible. The election of Donald Trump to the U.S. presidency and the 2016 vote in the United Kingdom to leave the European Union are the result of a populist fear of an unknown future. We’re told that the international political order, established after World War II, is imploding. A new form of belligerent politics has replaced the generosity of spirit that produced such great achievements as the United Nations and the Marshall Plan, which rebuilt war-ravaged Europe. Mindful of the dangers of climate change and nuclear catastrophe, the renowned physicist Stephen Hawking says, “We are at the most dangerous moment in the development of humanity”. No wonder people are gloomy.

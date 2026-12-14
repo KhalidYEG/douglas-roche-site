@@ -8,12 +8,10 @@ summary: Insider account of international diplomacy and activist momentum toward
 
 links:
   publisher: https://lorimer.ca/adults/product/how-we-stopped-loving-the-bomb/
-  bookmanager:
-  amazon: https://amazon.ca...
-  kobo: https://kobo.com...
-  apple: https://apple.com...
-  bookshop: 
-  worldcat: 
+  bookmanager: https://bookmanager.com/browse/filter/v/date/t/How%20We%20Stopped%20Loving%20the%20Bomb%20Douglas%20Roche
+  amazon: https://www.amazon.ca/dp/1552776522?plpRedirect=mhFallback&ref=clp_hp_h_pc
+  bookfinder: https://www.bookfinder.com/search/?isbn=9781552776520
+  worldcat: https://search.worldcat.org/title/693657665
   
 ---
 
