@@ -37,3 +37,7 @@ In 2018, he was recognized by the International Peace Bureau as one of three rec
 * Special Advisor on Disarmament and Security, Holy See Delegation to the UN General Assembly (1989-2008)
 * Founding Editor, Western Catholic Reporter (1965-1972)
 
+
+## Other Resources
+
+* [Official Fonds at Library and Archives Canada](https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?IdNumber=3940549&app=fonandcol)

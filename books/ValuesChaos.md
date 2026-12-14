@@ -24,7 +24,7 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 > <cite>—Rt. Hon. Kim Campbell, 19th Prime Minister of Canada</cite>
 
 > Few can compare with the timeless Douglas Roche, first elected in 1972, in assessing the pros and cons of our political leaders. For shrewd insights into how Mark Carney is reshaping Canada, this is a must read.
-> <cite>—Lawrence Martin, author and Globe and Mail columnist</cite>
+> <cite>—Lawrence Martin, author and *Globe and Mail* columnist</cite>
 
 > Timely, urgent, thoughtful and constructive, this is the debate Canadians should be having and the direction Canada should be heading.
 > <cite> —Alex Neve, former Executive Director, Amnesty International Canada and 2025 CBC Massey Lecturer</cite>

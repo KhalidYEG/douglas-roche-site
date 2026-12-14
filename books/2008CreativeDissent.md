@@ -16,8 +16,8 @@ A political autobiography that explores the tensions of balancing a public life 
 
 
 
-### Reviews & Media
-"Fluent, forceful, informed...Doug Roche set a high standard. He has been a relentless and skillful advocate of international peace and development...Roche's career helps us reflect on when, and how, a country like Canada - highly respected but not a superpower - can actually exert leadership in international affairs." - Rt. Hon. Joe Clark
+> Fluent, forceful, informed...Doug Roche set a high standard. He has been a relentless and skillful advocate of international peace and development...Roche's career helps us reflect on when, and how, a country like Canada - highly respected but not a superpower - can actually exert leadership in international affairs.
+> <cite>-Rt. Hon. Joe Clark</cite>
 
 
 

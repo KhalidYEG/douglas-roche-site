@@ -29,5 +29,5 @@ With a Resources section of websites, books and films.
 
 ### Reviews & Media
 
-"A passionate, important read. Douglas Roche is a knowledgeable, long-standing expert in the fight for peace and to save the planet from weapons of mass destruction."
--Michael Douglas, Actor, Producer and United Nations Messenger of Peace
+> A passionate, important read. Douglas Roche is a knowledgeable, long-standing expert in the fight for peace and to save the planet from weapons of mass destruction.
+> <cite>-Michael Douglas, Actor, Producer and United Nations Messenger of Peace</cite>
