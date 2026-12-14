@@ -4,7 +4,7 @@ year: 2020
 publisher: Khalid Yaqub
 isbn: 978-0995911321
 cover: /images/Recovery.jpg
-summary: Points to a new basis for hope in the urgent agenda for human security.
+summary: In this up-to-the-minute book, former Senator Douglas Roche, a leading Canadian advocate for peace, points to a new basis for hope in the urgent agenda for human security. 
 links:
   amazon: https://www.amazon.ca/Recovery-Peace-Prospects-Biden-Era/dp/0995911320
   kobo: https://www.kobo.com/ca/en/ebook/recovery-50
@@ -19,11 +19,11 @@ Humanity faces a triple emergency: the global problems of climate change, nuclea
 
 
 ### Reviews & Media
-'As our world begins to consider recovery -- from a global pandemic, from inflamed hateful divisions, even from environmental self-destruction -- we will need the guidance and leadership of wise thinkers and learned peacemakers. Recovery brings two such personalities together, Joe Biden and Douglas Roche, providing critical and timely insights for the years to come.'
-— Lieutenant-General (ret) The Honourable Romeo Dallaire
+> As our world begins to consider recovery -- from a global pandemic, from inflamed hateful divisions, even from environmental self-destruction -- we will need the guidance and leadership of wise thinkers and learned peacemakers. Recovery brings two such personalities together, Joe Biden and Douglas Roche, providing critical and timely insights for the years to come.'
+> <cite>— Lieutenant-General (ret) The Honourable Romeo Dallaire</cite>
 
-'I highly recommend *Recovery: Peace Prospects in the Biden Era*. I do not know how Doug Roche did it! An extremely timely, thoughtful, deeply informed analysis of Joe Biden the man and the president he may be. Roche's lens examines Biden as a potential climate champion, promoter of peace and disarmament, social justice - but more fundamentally, as a person who will listen and act with intention.'
-— Elizabeth May M.P., former Leader, Green Party of Canada
+> 'I highly recommend *Recovery: Peace Prospects in the Biden Era*. I do not know how Doug Roche did it! An extremely timely, thoughtful, deeply informed analysis of Joe Biden the man and the president he may be. Roche's lens examines Biden as a potential climate champion, promoter of peace and disarmament, social justice - but more fundamentally, as a person who will listen and act with intention.'
+> <cite>— Elizabeth May M.P., former Leader, Green Party of Canada</cite>
 
-'Brimming with political practicality informed by a generous humanity.'
-— Ernie Regehr, former Executive Director, Project Ploughshares
+> 'Brimming with political practicality informed by a generous humanity.'
+> <cite>— Ernie Regehr, former Executive Director, Project Ploughshares</cite>

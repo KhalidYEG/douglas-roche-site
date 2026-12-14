@@ -16,6 +16,9 @@ links:
 Published by the University of Alberta Press (where Roche also served as a Visiting Professor), the 189-page book progresses from diagnosing global problems to proposing actionable solutions:
 
 • The Costs of Disorder & The Trivialization of Life: Examines the economic, demographic, and human toll of ongoing military conflicts and global inequality.
+
 • The Movement Away from Militarism & A New Agenda for Peace: Explores opportunities created by the end of the Cold War to redirect resources toward development and peacekeeping.
+
 • Standards for an Equitable New World Order: Outlines the legal, economic, and diplomatic frameworks needed for sustainable international cooperation.
+
 • Overcoming Obstacles to Change & The Ethics of Leadership: Addresses political resistance and calls for principled leadership to finalize "The Bargain"
