@@ -21,22 +21,22 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 ### Praise for *Values | Chaos: Discovering Mark Carney and Canada's Role in a Ruptured World* 
 
 Doug Roche’s own experience and devotion to global security issues illuminates his discussion of Carney on the world stage… This timely book deserves wide readership not least, may I suggest, by Prime Minister Carney himself.
-—Rt. Hon. Kim Campbell, 19th Prime Minister of Canada
+**—Rt. Hon. Kim Campbell, 19th Prime Minister of Canada**
 
 Few can compare with the timeless Douglas Roche, first elected in 1972, in assessing the pros and cons of our political leaders. For shrewd insights into how Mark Carney is reshaping Canada, this is a must read.
-—Lawrence Martin, author and Globe and Mail columnist
+**—Lawrence Martin, author and Globe and Mail columnist**
 
 Timely, urgent, thoughtful and constructive, this is the debate Canadians should be having and the direction Canada should be heading.
-—Alex Neve, former Executive Director, Amnesty International Canada and 2025 CBC Massey Lecturer
+**—Alex Neve, former Executive Director, Amnesty International Canada and 2025 CBC Massey Lecturer**
 
 Roche's book is…a portal to a deeply human future amidst the cacophony, chaos, and conspiracy that mar our lives, individual and social. Prime Minister Carney would be well advised to put it on the top of his must reading list.
-—Michael W. Higgins, University President Emeritus, biographer and columnist
+**—Michael W. Higgins, University President Emeritus, biographer and columnist**
 
 Roche applies his deep knowledge of peace issues to scrutinize the baffling – and so far disappointing – mix of policies that Carney has taken as he’s tried to prevent Donald Trump from devouring Canada.
-—Linda McQuaig, author and journalist
+**—Linda McQuaig, author and journalist**
 
 …prescient and deeply rooted in the fabric of Canadian life. Roche is profoundly a citizen of the world, admired internationally for his consistency in the cause of peace. We need to hear and heed his voice!
-—Elizabeth May, Leader, Green Party of Canada
+**—Elizabeth May, Leader, Green Party of Canada**
 
 
 
@@ -53,8 +53,8 @@ Roche applies his deep knowledge of peace issues to scrutinize the baffling – 
 
 <div style="margin:1.75rem 0; max-width:720px;">
   <iframe
-    src="https://youtube-nocookie.com"
-    title="Book Launch Video"
+    src="https://youtu.be/d2uj2YJLuzU"
+    title="In Conversation with Satya Das"
     style="width:100%; aspect-ratio:16 / 9; border:0; border-radius:6px; box-shadow:0 4px 12px rgba(0,0,0,0.08);"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
     allowfullscreen
