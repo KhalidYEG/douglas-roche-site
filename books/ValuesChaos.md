@@ -4,7 +4,7 @@ year: 2026
 publisher: Khalid Yaqub
 isbn: "978-1069280305 (Print) /  978-1069280312 (eBook)"
 cover: /images/ValuesChaosCover.jpg
-summary: Traces Mark Carney's approach to peace and security issues as Canada fends off the avaricious President Trump. Examines how Canada's dramatic increase in military spending squares off with commitments to the UN agenda for peace. 
+summary: Traces Mark Carney's approach to peace and security issues as Canada fends off the avaricious President Trump. Examines how Canada's dramatic increase in military spending squares  with commitments to the UN agenda for peace. 
 links:
   bookmanager: https://bookmanager.com/browse/filter/v/date/t/Values%20Chaos%20Douglas%20Roche
   amazon: https://www.amazon.ca/gp/product/1069280305
@@ -37,6 +37,19 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 
 > …prescient and deeply rooted in the fabric of Canadian life. Roche is profoundly a citizen of the world, admired internationally for his consistency in the cause of peace. We need to hear and heed his voice!
 > <cite>—Elizabeth May, Leader, Green Party of Canada</cite>
+
+### Reviews & Media
+
+* [*Peace Magazine* Review](/images/PeaceMagazineValuesChaos.pdf)
+
+
+<figure style="margin:1.75rem 0;">
+  <img src="/images/RocheHeardontheHill.jpg" alt="Hill Times Page 2 Feature"
+       style="max-width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" />
+  <figcaption style="font-size:0.85rem; color:#5c6470; margin-top:0.5rem;">
+    Hill Times Page 2 Feature.
+  </figcaption>
+</figure>
 
 
 
