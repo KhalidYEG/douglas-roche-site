@@ -4,7 +4,7 @@ year: 2023
 publisher: Khalid Yaqub
 isbn: 978-0995911376 (Print) 
 cover: /images/KeepHopeAlive.jpg
-summary: Shines a light on the reasons for my hope that humanity can achieve a peaceful and just coexistence through the U.N.'s New Agenda for Peace. 
+summary: The Ukraine war is a scarring tragedy, with hundreds of thousands killed and wounded, famines worsened, nuclear warfare threatened, and diplomacy unraveled. How do we get to a place of hope from here? 
 
 links:
   amazon: https://www.amazon.ca/Keep-Hope-Alive-Essays-War-Free
