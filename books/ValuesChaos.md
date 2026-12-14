@@ -52,17 +52,6 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 </figure>
 
 
-
-
-<figure style="margin:1.75rem 0;">
-  <img src="/images/ValuesChaosFlyer.jpg" alt="Praise for *Values | Chaos*"
-       style="max-width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" />
-  <figcaption style="font-size:0.85rem; color:#5c6470; margin-top:0.5rem;">
-    Praise for *Values | Chaos*.
-  </figcaption>
-</figure>
-
-
 <div style="margin:1.75rem 0; max-width:720px;">
   <iframe
     src="https://youtube.com//embed/d2uj2YJLuzU"
@@ -74,4 +63,16 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
     loading="lazy">
   </iframe>
 </div>
+
+
+
+
+<figure style="margin:1.75rem 0;">
+  <img src="/images/ValuesChaosFlyer.jpg" alt="Praise for *Values | Chaos*"
+       style="max-width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" />
+  <figcaption style="font-size:0.85rem; color:#5c6470; margin-top:0.5rem;">
+    Praise for *Values | Chaos*.
+  </figcaption>
+</figure>
+
 
