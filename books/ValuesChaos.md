@@ -20,8 +20,8 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 
 ### Praise for *Values | Chaos: Discovering Mark Carney and Canada's Role in a Ruptured World* 
 
-Doug Roche’s own experience and devotion to global security issues illuminates his discussion of Carney on the world stage… This timely book deserves wide readership not least, may I suggest, by Prime Minister Carney himself.
-**—Rt. Hon. Kim Campbell, 19th Prime Minister of Canada**
+> Doug Roche’s own experience and devotion to global security issues illuminates his discussion of Carney on the world stage… This timely book deserves wide readership not least, may I suggest, by Prime Minister Carney himself.
+> <cite>—Rt. Hon. Kim Campbell, 19th Prime Minister of Canada</cite>
 
 Few can compare with the timeless Douglas Roche, first elected in 1972, in assessing the pros and cons of our political leaders. For shrewd insights into how Mark Carney is reshaping Canada, this is a must read.
 **—Lawrence Martin, author and Globe and Mail columnist**
