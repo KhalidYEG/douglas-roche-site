@@ -4,7 +4,7 @@ year: 1992
 publisher: HarperCollins
 isbn: 978-0006377573
 cover: /images/CatholicStorm.jpg
-summary: Addressing hot-button issues such as women's ordination, human sexuality, birth control, poverty, global peace, environmentalism, and the war on drugs
+summary: Addressing hot-button issues such as women's ordination, human sexuality, birth control, poverty, global peace, environmentalism, and the war on drugs.
 
 links:
   amazon: https://www.amazon.ca/Eye-Catholic-Storm-Church-Vatican/dp/0006377572

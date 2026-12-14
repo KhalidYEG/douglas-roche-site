@@ -4,7 +4,7 @@ year: 1979
 publisher: NC Press
 isbn: 978-0919601444
 cover: /images/WhatDevelopment.jpg
-summary: 
+summary: Draws on firsthand travels across Asia to argue that true development must prioritize human dignity.
 
 links:
   bookfinder: https://www.bookfinder.com/isbn/9780919601444/?author=&binding=ANY&condition=ANY&currency=CAD&destination=CA&firstEdition=false&isbn=9780919601444&keywords=&language=EN&maxPrice=&minPrice=&noIsbn=false&noPrintOnDemand=false&publicationMaxYear=&publicationMinYear=&publisher=&bunchKey=&signed=false&title=&viewAll=false

@@ -4,7 +4,7 @@ year: 1983
 publisher: NC Press
 isbn: 978-0919601833
 cover: /images/PoliticiansForPeace.jpg
-summary: 
+summary: A new global network of legislators working for human survival.
 
 links:
   amazon: https://www.amazon.com/dp/0919601839?plpRedirect=mhFallback&ref=clp_hp_h_pc
@@ -13,4 +13,4 @@ links:
 
 ---
 
-A new global network of legislators working for human survival
+A new global network of legislators working for human survival.

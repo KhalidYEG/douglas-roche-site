@@ -4,7 +4,7 @@ year:  1984
 publisher: NC Press / University of Toronto Press
 isbn: 9780920053287
 cover: /images/UNDividedWorld.jpg
-summary: Examines the UN's work and challenges during the Cold War era
+summary: Examines the UN's work and challenges during the Cold War era.
 
 links:
   bookfinder: https://www.bookfinder.com/isbn/9780920053287/?author=&binding=ANY&condition=ANY&currency=CAD&destination=CA&firstEdition=false&isbn=9780920053287&keywords=&language=EN&maxPrice=&minPrice=&noIsbn=false&noPrintOnDemand=false&publicationMaxYear=&publicationMinYear=&publisher=&bunchKey=&signed=false&title=&viewAll=false

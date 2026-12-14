@@ -4,7 +4,7 @@ year: 1976
 publisher: McClelland and Stewart
 isbn: 978-0771076800
 cover: /images/JusticeNotCharity.jpg
-summary: Examines Canada's relationship with developing countries
+summary: Examines Canada's relationship with developing countries.
 
 links:
   worldcat: https://search.worldcat.org/title/2524396?oclcNum=2524396

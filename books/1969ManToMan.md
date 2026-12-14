@@ -4,9 +4,8 @@ year: 1969
 publisher: Bruce Publishing
 isbn: N/A 
 cover: /images/ManToMan.jpg
-summary: A candid dialogue on renewal in the Catholic Church following the Second Vatican Council
+summary: A candid dialogue on renewal in the Catholic Church following the Second Vatican Council.
 
-links:
 
 ---
 

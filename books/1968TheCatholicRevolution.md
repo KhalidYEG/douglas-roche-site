@@ -4,7 +4,7 @@ year: 1968
 publisher: McKay
 isbn: N/A
 cover: /images/TheCatholicRevolution.jpg
-summary: Looks at internal divisions and shifts within the Catholic Church
+summary: Looks at internal divisions and shifts within the Catholic Church.
 
 links:
   amazon: https://www.amazon.ca/dp/B001MS9SKC
