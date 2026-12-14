@@ -5,6 +5,9 @@ publisher: Clarke, Irwin & Company
 isbn: N/A
 cover: /images/HumanSideOfPolitics.jpg
 summary: Examines the tension between an MP's moral convictions, constituent needs, and the demands of party loyalty.
+links:
+  worldcat: https://search.worldcat.org/title/2857036
+  
 
 
 

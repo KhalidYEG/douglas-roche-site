@@ -5,8 +5,9 @@ publisher: Bruce Publishing
 isbn: N/A 
 cover: /images/ManToMan.jpg
 summary: A candid dialogue on renewal in the Catholic Church following the Second Vatican Council.
-
-
+links: 
+  worldcat: https://search.worldcat.org/title/8763
+  
 ---
 
 Co-authored by Douglas J. Roche and Catholic Bishop Remi De Roo, capturing a candid dialogue on renewal in the Catholic Church following the Second Vatican Council.

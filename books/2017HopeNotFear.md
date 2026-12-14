@@ -8,6 +8,7 @@ summary: A calm assessment of the gains the world has already made, strengthenin
 links:
   bookmanager: https://bookmanager.com/browse/filter/v/date/t/Keep%20Hope%20Alive%20Douglas%20Roche
   amazon: https://www.amazon.ca/Hope-Not-Fear-Building-Fractured/dp/0995911304/
+  worldcat: https://search.worldcat.org/title/1262662907
 
 ---
 

@@ -8,8 +8,8 @@ summary: Outlines a 21st-century agenda for global human security.
 
 links:
   amazon: https://www.amazon.ca/Bread-Not-Bombs-Political-Justice/dp/0888643578
-  kobo: https://kobo.com...
-  apple: https://apple.com...
+  bookfinder: https://www.bookfinder.com/search/?isbn=9780888643575
+  worldcat: https://search.worldcat.org/title/243595415
 ---
 
 Today, housing, health, and education services are desperately needed for the world's poorest people, but instead governments spend billions on war. With six billion people on the earth, social justice sometimes seems farther off than ever. Senator Douglas Roche envisions a new future, with increased awareness of key global issues, where bread, not bombs, is the priority.

@@ -5,8 +5,8 @@ publisher: Western Catholic Reporter
 isbn: N/A
 cover: /images/NewWorld.jpg
 summary: Selected articles from Edmonton's Western Catholic Reporter.
-
 links:
+  worldcat: https://search.worldcat.org/title/46497432
 
 ---
 

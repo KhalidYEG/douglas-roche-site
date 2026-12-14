@@ -7,13 +7,13 @@ cover: /images/BeyondHiroshima.jpg
 summary: Outlines diplomatic solutions to overcome the crisis facing the Nuclear Non-Proliferation Treaty.
 
 links:
-  amazon: https://amazon.ca...
-  kobo: https://kobo.com...
-  apple: https://apple.com...
+  amazon: https://www.amazon.ca/Beyond-Hiroshima-Douglas-Roche/dp/2895076707/
+  bookfinder: https://www.bookfinder.com/isbn/9782895076704/
+  worldcat: https://search.worldcat.org/title/61174998
 ---
 
-In *Values | Chaos*, Senator Douglas Roche examines Canada's diplomatic choices in a rapidly shifting global order.
+When the first atomic bombs destroyed Hiroshima and Nagasaki in 1945, it could hardly have been imagined that 60 years later more than 30,000 nuclear weapons would be in existence. The Cold War is long over, but half the world's population still lives under a government that brandishes nuclear weapons.
 
-### Reviews & Media
-* **The Hill Times:** ["A timely call for principled Canadian diplomacy"](https://example.com)
-* **Book Launch Video:** [Watch Senator Roche's launch discussion on YouTube](https://youtube.com...)
+In this book, Douglas Roche, Canada's former Ambassador for Disarmament, exposes the myths about nuclear weapons and offers solutions that will help make global peace and political stability possible.
+
+In his view, it is reasonable to hope for and work for a world beyond Hiroshima.
