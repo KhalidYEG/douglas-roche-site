@@ -16,8 +16,8 @@ Today, housing, health, and education services are desperately needed for the wo
 Senator Roche's strong belief that human security is possible is complemented by a persuasive agenda for the 21st century. First, the international community must build the conditions for peace through nuclear disarmament. Second, nations must Co-operate to ensure equitable economic and social development. He foresees Canada taking a crucial role, building on its international reputation as a peacemaker.
 
 ### Reviews & Media
-"...presents in clear language and logic how the issues of violence and under-development must be addressed as intricate parts of the universal whole... 
--- Jim Wurst, United Nations Coordinator, Middle Powers Initiative
+> ...presents in clear language and logic how the issues of violence and under-development must be addressed as intricate parts of the universal whole... 
+> <cite>-- Jim Wurst, United Nations Coordinator, Middle Powers Initiative</cite>
 
-"Bread Not Bombs is a compelling piece that integrates very effectively the key survival issues of our day." 
--- Ernie Regehr, Director, Project Ploughshares
+> *Bread Not Bombs* is a compelling piece that integrates very effectively the key survival issues of our day.
+> <cite>-- Ernie Regehr, Director, Project Ploughshares</cite>
