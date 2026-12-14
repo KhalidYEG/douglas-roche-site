@@ -4,7 +4,7 @@ year: 2023
 publisher: Khalid Yaqub
 isbn: 978-0995911376 (Print) 
 cover: /images/KeepHopeAlive.jpg
-summary: Reflections on building a culture of peace in an era of global turmoil.
+summary: Shines a light on the reasons for my hope that humanity can achieve a peaceful and just coexistence through the U.N.'s New Agenda for Peace. 
 
 links:
   amazon: https://www.amazon.ca/Keep-Hope-Alive-Essays-War-Free
@@ -18,6 +18,5 @@ The Ukraine war is a scarring tragedy, with hundreds of thousands killed and wou
 
 ### Reviews & Media
 
-"As our world sits on the edge of great technological, social, and environmental change, humanity’s most valuable tools will not be weapons or AI, but wisdom and ethos. Enter Douglas Roche.... Senator Roche has provided us, yet again, with an inspirational call to action and a practical handbook for hope."
-
-— Lieutenant-General (ret) The Honourable Roméo Dallaire
+> As our world sits on the edge of great technological, social, and environmental change, humanity’s most valuable tools will not be weapons or AI, but wisdom and ethos. Enter Douglas Roche.... Senator Roche has provided us, yet again, with an inspirational call to action and a practical handbook for hope.
+> <cite>— Lieutenant-General (ret) The Honourable Roméo Dallaire</cite>
