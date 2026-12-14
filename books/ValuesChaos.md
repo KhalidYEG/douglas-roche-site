@@ -63,14 +63,15 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 </figure>
 
 
-
 <div style="margin:1.75rem 0; max-width:720px;">
   <iframe
-    src="https://youtu.be/d2uj2YJLuzU"
+    src="https://youtube.com//embed/d2uj2YJLuzU"
     title="In Conversation with Satya Das"
+    referrerpolicy="strict-origin-when-cross-origin"
     style="width:100%; aspect-ratio:16 / 9; border:0; border-radius:6px; box-shadow:0 4px 12px rgba(0,0,0,0.08);"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowfullscreen
     loading="lazy">
   </iframe>
 </div>
+
