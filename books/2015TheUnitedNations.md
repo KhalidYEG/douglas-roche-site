@@ -4,7 +4,7 @@ year: 2015
 publisher: Lorimer
 isbn: 978-1459409491 (Print) / 978-1459409507 (ebook)
 cover: /images/UN21stCentury.jpg
-summary: Documents how the UN is working to address key issues that threaten humanity's future
+summary: Documents how the UN is working to address key issues that threaten humanity's future.
 
 links:
   publisher: https://lorimer.ca/adults/product/the-united-nations-in-the-21st-century/

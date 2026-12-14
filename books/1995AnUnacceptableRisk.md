@@ -4,7 +4,7 @@ year: 1995
 publisher: Nuclear Age Peace Foundation
 isbn: 978-1895722123
 cover: /images/AnUnacceptableRisk.jpg
-summary: Examines the 1995 Non-Proliferation Treaty renewal 
+summary: Examines the 1995 Non-Proliferation Treaty renewal.
 
 links:
   bookfinder: https://www.bookfinder.com/isbn/9781895722123/?author=&binding=ANY&condition=ANY&currency=CAD&destination=CA&firstEdition=false&isbn=9781895722123&keywords=&language=EN&maxPrice=&minPrice=&noIsbn=false&noPrintOnDemand=false&publicationMaxYear=&publicationMinYear=&publisher=&bunchKey=&signed=false&title=&viewAll=false&mode=BASIC

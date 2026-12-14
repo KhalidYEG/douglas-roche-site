@@ -4,7 +4,7 @@ year: 2003
 publisher: Novalis
 isbn: 9782895074090
 cover: /images/HumanRightToPeace.jpg
-summary: Examines how replacing a global culture of war with a UN-recognized human right to peace can foster security in a post-9/11 world
+summary: Examines how replacing a global culture of war with a UN-recognized human right to peace can foster security in a post-9/11 world.
 
 links:
   amazon: https://amazon.ca...

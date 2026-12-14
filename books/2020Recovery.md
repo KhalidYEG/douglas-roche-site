@@ -2,17 +2,28 @@
 title: "Recovery: Peace Prospects in the Biden Era"
 year: 2020
 publisher: Khalid Yaqub
-isbn: 978-2896888948
+isbn: 978-0995911321
 cover: /images/Recovery.jpg
-summary: An examination of Canadian leadership, values, and multilateral diplomacy in a fractured world.
+summary: Points to a new basis for hope in the urgent agenda for human security.
 links:
-  amazon: https://amazon.ca...
-  kobo: https://kobo.com...
-  apple: https://apple.com...
+  amazon: https://www.amazon.ca/Recovery-Peace-Prospects-Biden-Era/dp/0995911320
+  kobo: https://www.kobo.com/ca/en/ebook/recovery-50
+  apple: https://books.apple.com/ca/book/recovery/id1546774096
 ---
 
-In *Values | Chaos*, Senator Douglas Roche examines Canada's diplomatic choices in a rapidly shifting global order.
+Humanity faces a triple emergency: the global problems of climate change, nuclear weapons, and the coronavirus are monumental. Cooperation between governments and peoples has never been so necessary for common survival. The election of Joe Biden as U.S. president opens a new path for world cooperation for peace. In this up-to-the-minute book, former Senator Douglas Roche, a leading Canadian advocate for peace, points to a new basis for hope in the urgent agenda for human security. The world — and Canada — must:
+* spur development
+* curb global warming
+* cut nuclear arms
+* advance human rights
+
 
 ### Reviews & Media
-* **The Hill Times:** ["A timely call for principled Canadian diplomacy"](https://example.com)
-* **Book Launch Video:** [Watch Senator Roche's launch discussion on YouTube](https://youtube.com...)
+'As our world begins to consider recovery -- from a global pandemic, from inflamed hateful divisions, even from environmental self-destruction -- we will need the guidance and leadership of wise thinkers and learned peacemakers. Recovery brings two such personalities together, Joe Biden and Douglas Roche, providing critical and timely insights for the years to come.'
+— Lieutenant-General (ret) The Honourable Romeo Dallaire
+
+'I highly recommend *Recovery: Peace Prospects in the Biden Era*. I do not know how Doug Roche did it! An extremely timely, thoughtful, deeply informed analysis of Joe Biden the man and the president he may be. Roche's lens examines Biden as a potential climate champion, promoter of peace and disarmament, social justice - but more fundamentally, as a person who will listen and act with intention.'
+— Elizabeth May M.P., former Leader, Green Party of Canada
+
+'Brimming with political practicality informed by a generous humanity.'
+— Ernie Regehr, former Executive Director, Project Ploughshares
