@@ -42,3 +42,55 @@ In 2018, he was recognized by the International Peace Bureau as one of three rec
 
 * [Official Fonds at Library and Archives Canada](https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?IdNumber=3940549&app=fonandcol)
 * [*Hill Times* columnist page](https://www.hilltimes.com/ht_author/douglas-roche/)
+
+
+## Inquiries
+
+<section style="background:#ffffff; border:1px solid #e2dfd7; border-left:4px solid #1b365d; border-radius:6px; padding:1.75rem; margin-top:2.5rem; max-width:680px;">
+  <h2 style="margin-top:0; font-size:1.3rem;">Media, Speaking &amp; Review Inquiries</h2>
+  <p style="margin-bottom:1.25rem; color:#3a3f47;">
+    For media interviews, keynote lectures, academic events, or review copy requests for
+    <em>Values | Chaos</em>, please send a message below:
+  </p>
+
+  <form action="https://formspree.io/f/xgayynwj" method="POST" style="display:flex; flex-direction:column; gap:1rem;">
+    <!-- Hidden honeypot field to block spam bots automatically -->
+    <input type="text" name="_gotcha" style="display:none;" />
+
+    <div>
+      <label for="name" style="display:block; font-size:0.9rem; font-weight:600; color:#1b365d; margin-bottom:0.3rem;">Your Name *</label>
+      <input type="text" id="name" name="name" required
+             style="width:100%; box-sizing:border-box; padding:0.6rem 0.75rem; border:1px solid #d5d1c8; border-radius:4px; font-size:1rem; font-family:inherit;" />
+    </div>
+
+    <div>
+      <label for="email" style="display:block; font-size:0.9rem; font-weight:600; color:#1b365d; margin-bottom:0.3rem;">Email Address *</label>
+      <input type="email" id="email" name="email" required
+             style="width:100%; box-sizing:border-box; padding:0.6rem 0.75rem; border:1px solid #d5d1c8; border-radius:4px; font-size:1rem; font-family:inherit;" />
+    </div>
+
+    <div>
+      <label for="topic" style="display:block; font-size:0.9rem; font-weight:600; color:#1b365d; margin-bottom:0.3rem;">Inquiry Type</label>
+      <select id="topic" name="topic"
+              style="width:100%; box-sizing:border-box; padding:0.6rem 0.75rem; border:1px solid #d5d1c8; border-radius:4px; font-size:1rem; font-family:inherit; background:#fff;">
+        <option value="Media / Interview Request">Media / Interview Request</option>
+        <option value="Speaking / Event Invitation">Speaking / Event Invitation</option>
+        <option value="Review Copy Request (Values | Chaos)">Review Copy Request (Values | Chaos)</option>
+        <option value="General / Archive Question">General / Archive Question</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="message" style="display:block; font-size:0.9rem; font-weight:600; color:#1b365d; margin-bottom:0.3rem;">Message *</label>
+      <textarea id="message" name="message" rows="5" required
+                style="width:100%; box-sizing:border-box; padding:0.6rem 0.75rem; border:1px solid #d5d1c8; border-radius:4px; font-size:1rem; font-family:inherit;"></textarea>
+    </div>
+
+    <div>
+      <button type="submit"
+              style="background:#8b2635; color:#ffffff; border:none; padding:0.65rem 1.35rem; border-radius:4px; font-size:0.95rem; font-weight:600; cursor:pointer;">
+        Send Inquiry
+      </button>
+    </div>
+  </form>
+</section>
