@@ -75,3 +75,8 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 </figure>
 
 
+<div style="background:#ffffff; border:1px solid #e2dfd7; border-left:4px solid #1b365d; border-radius:6px; padding:1.15rem 1.4rem; margin-top:2rem;">
+  <strong>Media, Speaking &amp; Review Copies:</strong>
+  Journalists, event organizers, and book clubs can
+  <a href="/bio/#contact" style="color:#8b2635; font-weight:600;">request a review copy or inquire about speaking engagements here</a>.
+</div>

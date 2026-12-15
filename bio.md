@@ -5,6 +5,9 @@ title: Biography
 
 # Biography
 
+*For media interviews, speaking invitations, or review copy requests, [jump to the contact form below](#contact).*
+
+
 <img src="/images/portrait.jpg" alt="Senator Douglas Roche, O.C." 
      style="float:right; width:200px; margin:0 0 1.25rem 1.5rem; border-radius:6px; border:1px solid #e2dfd7;" />
 
@@ -46,7 +49,7 @@ In 2018, he was recognized by the International Peace Bureau as one of three rec
 
 
 
-<section style="background:#ffffff; border:1px solid #e2dfd7; border-left:4px solid #1b365d; border-radius:6px; padding:1.5rem 1.75rem; margin-top:2.25rem; max-width:680px;">
+<section id="contact" style="background:#ffffff; border:1px solid #e2dfd7; border-left:4px solid #1b365d; border-radius:6px; padding:1.5rem 1.75rem; margin-top:2.25rem; max-width:680px;">
   <h2 style="margin-top:0; margin-bottom:0.4rem; font-size:1.3rem;">Media, Speaking &amp; Review Inquiries</h2>
   <p style="margin-top:0; margin-bottom:1.1rem; color:#3a3f47; font-size:0.95rem;">
     For media interviews, keynote lectures, academic events, or review copy requests for
