@@ -18,7 +18,6 @@ Mark Carney was sworn in as the 24th Prime Minister of Canada on March 14, 2025 
 Carney dramatically increased Canada’s military spending, but what has he done to boost the U.N.
 agenda for peace? Where does he stand on the great issues of war and peace in our turbulent times? What has been the cost of fending oﬀ the avaricious U.S. President Donald Trump? Former Senator Douglas Roche, whose previous books include *The Human Right to Peace* and *Global Conscience*, traces Carney’s approach to peace and security issues.
 
-### Praise for *Values | Chaos: Discovering Mark Carney and Canada's Role in a Ruptured World* 
 
 > Doug Roche’s own experience and devotion to global security issues illuminates his discussion of Carney on the world stage… This timely book deserves wide readership not least, may I suggest, by Prime Minister Carney himself.
 > <cite>—Rt. Hon. Kim Campbell, 19th Prime Minister of Canada</cite>
