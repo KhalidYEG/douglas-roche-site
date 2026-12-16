@@ -51,6 +51,7 @@ In 2018, he was recognized by the International Peace Bureau as one of three rec
 
 * [Official Fonds at Library and Archives Canada](https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?IdNumber=3940549&app=fonandcol)
 * [*Hill Times* columnist page](https://www.hilltimes.com/ht_author/douglas-roche/)
+* [*Peace Magazine* profile](https://peacemagazine.org/archive/v35n2p25.htm)
 
 
 
