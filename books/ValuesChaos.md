@@ -39,7 +39,7 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 
 ### Reviews & Media
 
-* [*Peace Magazine* Review](/images/PeaceMagazineValuesChaos.pdf)
+* [*Peace Magazine* Review (Oct/Dec 2026](/images/PeaceMagazineValuesChaos.pdf)
 * [*Ploughshares Monitor* Review (Winter 2026)](/images/ValuesChaosPloughsharesMonitorReview.pdf)
 
 
