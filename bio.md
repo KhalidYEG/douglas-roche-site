@@ -9,9 +9,9 @@ title: Biography
 
 
 <figure>
-  <a href="/images/DouglasRoche300dpi"><img src="/images/portrait.jpg" alt="Senator Douglas Roche, O.C." 
+  <a href="/images/DouglasRoche300dpi.jpg"><img src="/images/portrait.jpg" alt="Senator Douglas Roche, O.C." 
      style="float:right; width:200px; margin:0 0 1.25rem 1.5rem; border-radius:6px; border:1px solid #e2dfd7;" /></a>
-  <figcaption><a href="/images/DouglasRoche300dpi">High-res headshot</a><figcaption>
+  <figcaption>Click image for high-res headshot<figcaption>
 </figure>
 
 
