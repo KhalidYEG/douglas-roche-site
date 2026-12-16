@@ -25,3 +25,7 @@ Roche documents how the UN is working to address key issues that threaten humani
 
 This book offers insight into an organization whose work is often decried by critics, often ignored by political leaders, and often invisible to the world's public.
 
+
+### Reviews & Media
+
+* [Q&A at the United Nations Bookshop](https://www.un.org/en/academic-impact/qa-doug-roche-–-un-21st-century)
