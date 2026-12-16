@@ -8,8 +8,11 @@ title: Biography
 *For media interviews, speaking invitations, or review copy requests, [jump to the contact form below](#contact).*
 
 
-<img src="/images/portrait.jpg" alt="Senator Douglas Roche, O.C." 
-     style="float:right; width:200px; margin:0 0 1.25rem 1.5rem; border-radius:6px; border:1px solid #e2dfd7;" />
+<figure>
+  <a href="/images/DouglasRoche300dpi"><img src="/images/portrait.jpg" alt="Senator Douglas Roche, O.C." 
+     style="float:right; width:200px; margin:0 0 1.25rem 1.5rem; border-radius:6px; border:1px solid #e2dfd7;" /></a>
+  <figcaption><a href="/images/DouglasRoche300dpi">High-res headshot</a><figcaption>
+</figure>
 
 
 The Hon. Douglas Roche, O.C., is an author, parliamentarian and diplomat, who has specialized throughout his 50-year public career in peace and human security issues. He lectures widely on peace and nuclear disarmament themes.
