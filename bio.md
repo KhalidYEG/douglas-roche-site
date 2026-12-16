@@ -8,10 +8,13 @@ title: Biography
 *For media interviews, speaking invitations, or review copy requests, [jump to the contact form below](#contact).*
 
 
-<figure>
-  <a href="/images/DouglasRoche300dpi.jpg"><img src="/images/portrait.jpg" alt="Senator Douglas Roche, O.C." 
-     style="float:right; width:200px; margin:0 0 1.25rem 1.5rem; border-radius:6px; border:1px solid #e2dfd7;" /></a>
-  <figcaption>Click image for high-res headshot<figcaption>
+<figure style="float:right; width:200px; margin:0 0 1.25rem 1.5rem; text-align:center;">
+  <a href="/images/DouglasRoche300dpi.jpg" target="_blank" rel="noopener" title="Open high-resolution headshot">
+    <img src="/images/portrait.jpg" alt="Senator Douglas Roche, O.C." style="width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" />
+  </a>
+  <figcaption style="font-size:0.82rem; color:#5c6470; margin-top:0.45rem; line-height:1.35;">
+    <a href="/images/DouglasRoche300dpi.jpg" target="_blank" rel="noopener" style="color:#1b365d; text-decoration:underline;">Click for a high-res headshot</a>
+  </figcaption>
 </figure>
 
 
