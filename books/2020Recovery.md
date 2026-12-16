@@ -30,7 +30,7 @@ Humanity faces a triple emergency: the global problems of climate change, nuclea
 
 
 > Please read Senator Doug Roche’s little book. I am asking that not only because I happen to have 11 grandchildren, although that should be a sufficient reason in itself, but because I am convinced that Roche’s Recovery actually does lead to a recovery for a wounded world.
-> <cite> -Jim Creskey, publisher, The Hill Times, November 23, 2020 [(Full review in PDF)](/books/PressMaterial/RecoveryPresskit/RecoveryCreskey_ht.pdf) </cite>
+> <cite> -Jim Creskey, publisher, The Hill Times, November 23, 2020 [(Full review in PDF)](/images/RecoveryCreskey_ht.pdf) </cite>
 
 
 
