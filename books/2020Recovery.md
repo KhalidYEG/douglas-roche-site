@@ -34,6 +34,22 @@ Humanity faces a triple emergency: the global problems of climate change, nuclea
 
 
 
+
+<div style="margin:1.75rem 0; max-width:720px;">
+  <iframe
+    src="https://youtube.com//embed/6BE_rBZl5FI"
+    title="Interview with Steven Staples, Chairperson, PeaceQuest, November 22, 2020"
+    referrerpolicy="strict-origin-when-cross-origin"
+    style="width:100%; aspect-ratio:16 / 9; border:0; border-radius:6px; box-shadow:0 4px 12px rgba(0,0,0,0.08);"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
+
+
+
+
 <div style="margin:1.75rem 0; max-width:720px;">
   <iframe
     src="https://youtube.com//embed/UYLHcGLeSC4"
@@ -45,4 +61,6 @@ Humanity faces a triple emergency: the global problems of climate change, nuclea
     loading="lazy">
   </iframe>
 </div>
+
+
 
