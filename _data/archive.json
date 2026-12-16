@@ -1,12 +1,23 @@
 {
   "title": "Senator Douglas Roche, O.C. Writings",
   "author": "Senator Douglas Roche, O.C.",
-  "totalCount": 373,
+  "totalCount": 374,
   "dateRange": {
     "earliest": "1997-03-18",
     "latest": "2026-04-06"
   },
   "writings": [
+
+    {
+      "date": "2026-12-01",
+      "year": 2026,
+      "displayDate": "01 Dec",
+      "title": "Values | Chaos: In Conversation with Satya Das",
+      "venue": null,
+      "category": "nuclear",
+      "mediaType": "video",
+      "url": "https://youtu.be/d2uj2YJLuzU"
+    },
     {
       "date": "2026-12-07",
       "year": 2026,
