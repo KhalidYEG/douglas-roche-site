@@ -78,10 +78,10 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
 
 
 <figure style="margin:1.75rem 0;">
-  <img src="/images/ValuesChaosFlyer.jpg" alt="Praise for *Values | Chaos*"
-       style="max-width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" />
+  <a href="/images/ValuesChaosFlyer.pdf><img src="/images/ValuesChaosFlyer.jpg" alt="Praise for *Values | Chaos*"
+       style="max-width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" /></a>
   <figcaption style="font-size:0.85rem; color:#5c6470; margin-top:0.5rem;">
-    Praise for *Values | Chaos*.
+    Downloadable flyer for *Values | Chaos* (JPG & PDF).
   </figcaption>
 </figure>
 
