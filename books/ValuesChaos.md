@@ -48,7 +48,7 @@ agenda for peace? Where does he stand on the great issues of war and peace in ou
   <img src="/images/ValuesChaos-HillTimesCoverStory.png" alt="Values | Chaos book featured front-and-center on *The Hill Times* Cover / Page 1"
        style="max-width:100%; height:auto; border-radius:6px; border:1px solid #e2dfd7; display:block;" />
   <figcaption style="font-size:0.85rem; color:#5c6470; margin-top:0.5rem;">
-    Hill Times Page 2 Feature.
+    *Values | Chaos* book featured front-and-center on *The Hill Times* Cover / Page 1.
   </figcaption>
 </figure>
 
